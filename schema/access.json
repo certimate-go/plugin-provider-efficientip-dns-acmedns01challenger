@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "efficientip-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.efficientip-dns.access.username",
+        "required": true
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.efficientip-dns.access.password",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "hostname",
+        "valueType": "text",
+        "labelKey": "plugin.efficientip-dns.access.hostname",
+        "required": true
+      },
+      {
+        "name": "dnsName",
+        "valueType": "text",
+        "labelKey": "plugin.efficientip-dns.access.dnsName",
+        "required": true
+      }
+    ]
+  }
+}

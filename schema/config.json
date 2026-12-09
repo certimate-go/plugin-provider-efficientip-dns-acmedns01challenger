@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "efficientip-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "insecureSkipVerify",
+        "valueType": "text",
+        "labelKey": "plugin.efficientip-dns.config.insecureSkipVerify"
+      },
+      {
+        "name": "viewName",
+        "valueType": "text",
+        "labelKey": "plugin.efficientip-dns.config.viewName"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.efficientip-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

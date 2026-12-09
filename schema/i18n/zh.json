@@ -1,0 +1,11 @@
+{
+  "plugin.efficientip-dns.name": "Efficient IP",
+  "plugin.efficientip-dns.description": "通过 Efficient IP 完成 ACME DNS-01 验证。",
+  "plugin.efficientip-dns.access.username": "用户名",
+  "plugin.efficientip-dns.access.password": "密码",
+  "plugin.efficientip-dns.access.hostname": "主机名",
+  "plugin.efficientip-dns.access.dnsName": "DNS 名称",
+  "plugin.efficientip-dns.config.insecureSkipVerify": "跳过校验 跳过 验证",
+  "plugin.efficientip-dns.config.viewName": "视图 名称",
+  "plugin.efficientip-dns.config.httpTimeout": "HTTP 超时"
+}

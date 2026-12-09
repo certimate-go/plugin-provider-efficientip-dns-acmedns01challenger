@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "efficientip-dns",
+  "access_provider_type": "efficientip-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "efficientip-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.efficientip-dns.name",
+  "description": "ACME DNS-01 via Efficient IP."
+}

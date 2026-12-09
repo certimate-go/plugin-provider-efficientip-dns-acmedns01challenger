@@ -1,0 +1,11 @@
+{
+  "plugin.efficientip-dns.name": "Efficient IP",
+  "plugin.efficientip-dns.description": "ACME DNS-01 via Efficient IP.",
+  "plugin.efficientip-dns.access.username": "Username",
+  "plugin.efficientip-dns.access.password": "Password",
+  "plugin.efficientip-dns.access.hostname": "Hostname (ex: foo.example.com)",
+  "plugin.efficientip-dns.access.dnsName": "DNS name (ex: dns.smart)",
+  "plugin.efficientip-dns.config.insecureSkipVerify": "Whether or not to verify EfficientIP API certificate",
+  "plugin.efficientip-dns.config.viewName": "View name (ex: external)",
+  "plugin.efficientip-dns.config.httpTimeout": "API request timeout in seconds"
+}
